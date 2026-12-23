@@ -130,28 +130,27 @@ img{display:block}
 
 <style>
 .craft{background:linear-gradient(135deg,var(--blush) 0%,var(--cream) 100%)}
-.craft-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;align-items:center}
-.craft-image{height:100%;min-height:520px;overflow:hidden;display:grid;grid-template-columns:0.6fr 1fr}
-.craft-image img{width:100%;height:100%;min-width:0;object-fit:cover;object-position:center 30%}
-.craft-image img.craft-tall{object-position:center top}
-.craft-content{padding:6rem 4rem}
+.craft-inner{display:grid;grid-template-columns:.72fr 1.2fr 1fr;align-items:stretch}
+.craft-photo{min-width:0;min-height:560px;overflow:hidden}
+.craft-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.craft-photo.craft-tall img{object-position:center top}
+.craft-content{padding:5rem 3rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
 .craft-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,2.5rem);font-weight:400;margin-bottom:1rem}
 .craft-subtitle{color:var(--text-secondary);margin-bottom:2.5rem}
-.partnership-tags{display:flex;flex-wrap:wrap;gap:1rem}
+.partnership-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
 .tag{padding:.75rem 1.25rem;background:white;border:1px solid transparent;font-size:.85rem;transition:all .3s ease;cursor:default}
 .tag:hover{border-color:var(--gold);transform:scale(1.05)}
 @media (max-width:968px){
   .craft-inner{grid-template-columns:1fr}
-  .craft-image{min-height:0;aspect-ratio:4/3}
-  .craft-content{padding:4rem 2rem;text-align:center}
-  .partnership-tags{justify-content:center}
+  .craft-photo{min-height:0;aspect-ratio:4/5}
+  .craft-photo:last-child{aspect-ratio:1/1}
+  .craft-content{padding:4rem 2rem}
 }
 </style>
 <section class="craft">
   <div class="craft-inner">
-    <div class="craft-image">
-      <img class="craft-tall" src="img/violett-event.jpg" alt="Violett Gaida in a red sequin dress at an event step-and-repeat" loading="lazy">
-      <img src="img/violett-pose.jpg" alt="Violett Gaida posing in a black swimsuit on South Beach" loading="lazy">
+    <div class="craft-photo craft-tall">
+      <img src="img/violett-event.jpg" alt="Violett Gaida in a red sequin dress at an event step-and-repeat" loading="lazy">
     </div>
     <div class="craft-content">
       <p class="section-label">In the Room</p>
@@ -166,6 +165,9 @@ img{display:block}
         <span class="tag">Stage Presence</span>
         <span class="tag">Show &amp; Casting Prep</span>
       </div>
+    </div>
+    <div class="craft-photo">
+      <img src="img/violett-pose.jpg" alt="Violett Gaida posing in a black swimsuit on South Beach" loading="lazy">
     </div>
   </div>
 </section>
